@@ -1,0 +1,29 @@
+{
+    "prefix": "iconoven",
+    "name": "IconOven",
+    "total": 18236,
+    "author": {
+        "name": "Appic Marketing",
+        "url": "https://iconoven.com/icons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT"
+    },
+    "samples": [
+        "bell",
+        "home",
+        "credit-card",
+        "bell-sharp",
+        "home-sharp",
+        "credit-card-sharp"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Precise Shapes",
+        "Has Padding",
+        "Uses Stroke"
+    ],
+    "palette": false
+}
